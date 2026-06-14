@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Sravani ❤️</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== SECTION 0: LANDING HERO ===== -->
+  <section id="hero" class="hero-section">
+    <div class="hero-overlay"></div>
+    <img src="images/hero/hero.jpg" alt="Her Photo" class="hero-bg" id="heroBg"/>
+    <div class="hero-content">
+      <p class="hero-eyebrow">✨ A Special Celebration ✨</p>
+      <h1 class="hero-title">Happy Birthday,<br/><span class="hero-name">Sravani</span> ❤️</h1>
+      <p class="hero-subtitle">Let's take a journey through some beautiful memories.</p>
+      <a href="#childhood" class="start-btn" onclick="startJourney(event)">
+        Start the Journey
+        <span class="btn-arrow">↓</span>
+      </a>
+    </div>
+    <div class="hero-petals" id="heroPetals"></div>
+    <div class="scroll-hint">scroll down</div>
+  </section>
+
+  <!-- ===== SECTION 1: CHILDHOOD ===== -->
+  <section id="childhood" class="section childhood-section">
+    <div class="section-header">
+      <span class="section-eyebrow">Chapter One</span>
+      <h2 class="section-title">Childhood Memories 👶</h2>
+      <p class="section-subtitle">Where every giggle was magic and every day was an adventure</p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item" data-age="Age 1–2">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <img src="images/childhood/child1.jpg" alt="Childhood memory 1" class="timeline-img reveal-img"/>
+          <p class="timeline-caption">The cutest smile started here 😊</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-age="Age 3">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <img src="images/childhood/child2.jpg" alt="Childhood memory 2" class="timeline-img reveal-img"/>
+          <p class="timeline-caption">Already stealing hearts. 💕</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-age="Age 4">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <img src="images/childhood/child3.jpg" alt="Childhood memory 3" class="timeline-img reveal-img"/>
+          <p class="timeline-caption">Pure joy, pure magic ✨</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-age="Age 5">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <img src="images/childhood/child4.jpg" alt="Childhood memory 4" class="timeline-img reveal-img"/>
+          <p class="timeline-caption">Growing brighter every single day 🌟</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-age="Age 5+">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <img src="images/childhood/child5.jpg" alt="Childhood memory 5" class="timeline-img reveal-img"/>
+          <p class="timeline-caption">The world didn't know it yet — but you were extraordinary 🌸</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: GROWING UP ===== -->
+  <section id="growing-up" class="section growing-section">
+    <div class="section-header light">
+      <span class="section-eyebrow">Chapter Two</span>
+      <h2 class="section-title">Growing Up 🌸</h2>
+    </div>
+
+    <div class="growing-grid">
+      <div class="growing-card reveal-img">
+        <img src="images/growing-up/grow1.jpg" alt="Growing up 1"/>
+        <div class="growing-label">School Days</div>
+      </div>
+      <div class="growing-card reveal-img">
+        <img src="images/growing-up/grow2.jpg" alt="Growing up 2"/>
+        <div class="growing-label">Family Moments</div>
+      </div>
+      <div class="growing-card reveal-img">
+        <img src="images/growing-up/grow3.jpg" alt="Growing up 3"/>
+        <div class="growing-label">Funny Memories 😄</div>
+      </div>
+      <div class="growing-card reveal-img">
+        <img src="images/growing-up/grow4.jpg" alt="Growing up 4"/>
+        <div class="growing-label">Best Times</div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-mark">"</div>
+      <p class="quote-text">Every year added a new story, a new smile,<br/>and a stronger version of you.</p>
+      <div class="quote-mark close">"</div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: PRESENT DAY ===== -->
+  <section id="present" class="section present-section">
+    <div class="section-header">
+      <span class="section-eyebrow">Chapter Three</span>
+      <h2 class="section-title">Present Day ✨</h2>
+      <p class="section-subtitle">Today you are not just older, but more amazing than ever.</p>
+    </div>
+
+    <div class="masonry-grid" id="masonryGrid">
+      <div class="masonry-item reveal-img" onclick="openLightbox('images/present/present1.jpg')">
+        <img src="images/present/present1.jpg" alt="Present 1"/>
+        <div class="masonry-overlay"><span>View ✨</span></div>
+      </div>
+      <div class="masonry-item reveal-img" onclick="openLightbox('images/present/present2.jpg')">
+        <img src="images/present/present2.jpg" alt="Present 2"/>
+        <div class="masonry-overlay"><span>View ✨</span></div>
+      </div>
+      <div class="masonry-item reveal-img" onclick="openLightbox('images/present/present3.jpg')">
+        <img src="images/present/present3.jpg" alt="Present 3"/>
+        <div class="masonry-overlay"><span>View ✨</span></div>
+      </div>
+      <div class="masonry-item reveal-img" onclick="openLightbox('images/present/present4.jpg')">
+        <img src="images/present/present4.jpg" alt="Present 4"/>
+        <div class="masonry-overlay"><span>View ✨</span></div>
+      </div>
+      <div class="masonry-item reveal-img" onclick="openLightbox('images/present/present5.jpg')">
+        <img src="images/present/present5.jpg" alt="Present 5"/>
+        <div class="masonry-overlay"><span>View ✨</span></div>
+      </div>
+      <div class="masonry-item reveal-img" onclick="openLightbox('images/present/present6.jpg')">
+        <img src="images/present/present6.jpg" alt="Present 6"/>
+        <div class="masonry-overlay"><span>View ✨</span></div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+      <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+      <img id="lightboxImg" src="" alt="Preview"/>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: BIRTHDAY LETTER ===== -->
+  <section id="letter" class="section letter-section">
+    <div class="section-header light">
+      <span class="section-eyebrow">From the Heart</span>
+      <h2 class="section-title">A Birthday Letter 💌</h2>
+    </div>
+    <div class="letter-wrapper">
+      <div class="letter-paper">
+        <div class="letter-decoration top"></div>
+        <p class="letter-date">June 15, 2025</p>
+        <p class="letter-salutation">Dearest Sravani,</p>
+        <p class="letter-body">
+          Happy Birthday! 🎂<br/><br/>
+          Thank you for being such a wonderful person in my life. Your smile has a way of making ordinary days brighter and even the hardest moments feel lighter. The way you carry yourself — with grace, warmth, and that infectious laugh — it never fails to make the whole room feel alive.<br/><br/>
+          I still remember the little things: the way your eyes light up when you talk about something you love, the kindness you show without even realising it, the strength you've carried through every chapter of your life.<br/><br/>
+          You deserve every beautiful thing this world has to offer. May this year bring you happiness, success, and everything you've been quietly wishing for.<br/><br/>
+          Here's to you — today, tomorrow, and always. 🌸<br/><br/>
+          With all my ....,<br/>
+          <span class="letter-signature">Sri Vishnu ❤️</span>
+        </p>
+        <div class="letter-decoration bottom"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5: MEMORY JAR ===== -->
+  <section id="memory-jar" class="section memory-section">
+    <div class="section-header">
+      <span class="section-eyebrow">Little Treasures</span>
+      <h2 class="section-title">Memory Jar 🎁</h2>
+      <p class="section-subtitle">Click each card to reveal something special</p>
+    </div>
+
+    <div class="memory-grid">
+
+      <div class="memory-card" onclick="flipCard(this)">
+        <div class="card-inner">
+          <div class="card-front">
+            <span class="card-icon">😊</span>
+            <p>Favourite Smile</p>
+          </div>
+          <div class="card-back">
+            <p>That smile of yours — the one that appears when you're truly happy. It lights up everything around you. 🌟</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="memory-card" onclick="flipCard(this)">
+        <div class="card-inner">
+          <div class="card-front">
+            <span class="card-icon">📷</span>
+            <p>Favourite Photo</p>
+          </div>
+          <div class="card-back">
+            <p>Every photo of you tells a story, but my favourite is the one where you look completely yourself — free and beautiful. 📸</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="memory-card" onclick="flipCard(this)">
+        <div class="card-inner">
+          <div class="card-front">
+            <span class="card-icon">🌟</span>
+            <p>Best Quality</p>
+          </div>
+          <div class="card-back">
+            <p>Your kindness. It's not something you switch on — it's who you are, always and without effort. 💖</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="memory-card" onclick="flipCard(this)">
+        <div class="card-inner">
+          <div class="card-front">
+            <span class="card-icon">🎂</span>
+            <p>One Wish for You</p>
+          </div>
+          <div class="card-back">
+            <p>I wish you a year full of love, laughter, and every dream you've been brave enough to hold onto. 🌸✨</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="memory-card" onclick="flipCard(this)">
+        <div class="card-inner">
+          <div class="card-front">
+            <span class="card-icon">💫</span>
+            <p>Favourite Memory</p>
+          </div>
+          <div class="card-back">
+            <p>That train journey with you… sitting right beside you, watching the world pass by — I never wanted it to end. 🚂💕</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="memory-card" onclick="flipCard(this)">
+        <div class="card-inner">
+          <div class="card-front">
+            <span class="card-icon">🌺</span>
+            <p>What You Mean to Me</p>
+          </div>
+          <div class="card-back">
+            <p>You are one of those rare people who make the world genuinely better just by being in it. 🌍❤️</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6: COUNTDOWN / CELEBRATION ===== -->
+  <section id="countdown" class="section countdown-section">
+    <div class="countdown-bg"></div>
+    <div class="countdown-content" id="countdownContent">
+      <p class="countdown-eyebrow">The Special Day</p>
+      <h2 class="countdown-title">Counting Down to Sravani's Birthday 🎂</h2>
+      <div class="countdown-timer" id="countdownTimer">
+        <div class="time-block">
+          <span class="time-num" id="days">00</span>
+          <span class="time-label">Days</span>
+        </div>
+        <div class="time-sep">:</div>
+        <div class="time-block">
+          <span class="time-num" id="hours">00</span>
+          <span class="time-label">Hours</span>
+        </div>
+        <div class="time-sep">:</div>
+        <div class="time-block">
+          <span class="time-num" id="minutes">00</span>
+          <span class="time-label">Minutes</span>
+        </div>
+        <div class="time-sep">:</div>
+        <div class="time-block">
+          <span class="time-num" id="seconds">00</span>
+          <span class="time-label">Seconds</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Celebration state (shown when it's her birthday) -->
+    <div class="celebration-content hidden" id="celebrationContent">
+      <div class="celebration-emoji">🎊</div>
+      <h2 class="celebration-title">Happy Birthday Sravani! 🎂</h2>
+      <p class="celebration-sub">❤️ Today is all about you ❤️</p>
+      <p class="celebration-message">Wishing you the most magical day filled with love, joy, and everything beautiful!</p>
+      <div class="celebration-hearts" id="celebrationHearts"></div>
+    </div>
+
+    <!-- Confetti canvas -->
+    <canvas id="confettiCanvas"></canvas>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
